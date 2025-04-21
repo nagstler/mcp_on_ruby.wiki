@@ -19,7 +19,7 @@ This wiki serves as the comprehensive guide to help you integrate, configure, an
 
 ### Framework Integrations
 - [Rails Integration](Rails-Integration)
-  - [Using with Redis Storage](Using-with-Redis-Storage)
+  - [Redis Storage](Using-with-Redis-Storage)
 
 ## Documentation Structure
 
