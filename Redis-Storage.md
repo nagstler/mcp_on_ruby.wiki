@@ -1,5 +1,5 @@
 
-# Rails Integration with Redis Storage
+## Rails Integration with Redis Storage
 
 This guide shows how to integrate Ruby MCP with Redis as a storage backend in a Rails application.
 
