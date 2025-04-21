@@ -1,34 +1,36 @@
 # MCP on Ruby Wiki
 
-Welcome to the official wiki for [`mcp_on_ruby`](https://github.com/nagstler/mcp_on_ruby)!
+Welcome to the official documentation for `mcp_on_ruby` - a Ruby implementation of the Managed Conversation Protocol.
 
-Here you'll find comprehensive guides and practical documentation to help you effectively use **MCP on Ruby**
+This wiki serves as the comprehensive guide to help you integrate, configure, and optimize MCP in your Ruby applications.
 
-## 🧭 Wiki Sections
+## Navigation
 
-### 🟢 Getting Started
-- [[Installation]]
-- [[Quick Start]]
-- [[Basic Concepts]]
+### Getting Started
+- [Installation](Installation)
+- [Quick Start](Quick-Start)
+- [Basic Concepts](Basic-Concepts)
 
-### ⚙️ Core Features
-- [[Storage]]
-  - [[Memory Storage]]
-  - [[Redis Storage]]
-- [[API Reference]]
+### Core Features
+- [Storage](Storage)
+  - [Memory Storage](Memory-Storage)
+  - [Redis Storage](Redis-Storage)
+- [API Reference](API-Reference)
 
-### 🧱 Framework Integrations
-- [[Rails Integration]]
-  - [[Using with Redis Storage]]
-  - [[Using with Memory Storage]]
-  - [[Rails Configuration Options]]
+### Framework Integrations
+- [Rails Integration](Rails-Integration)
+  - [Using with Redis Storage](Using-with-Redis-Storage)
 
-### 🚀 Advanced Topics
-- [[Performance Optimization]]
-- [[Security Considerations]]
-- [[Deployment Strategies]]
+## Documentation Structure
 
-### 🤝 Contributing
-- [[Development Setup]]
-- [[Coding Standards]]
-- [[Testing]]
+This documentation is organized to support both new users getting started with MCP on Ruby and experienced developers seeking specific implementation details.
+
+Each section builds on the previous ones, but feel free to navigate directly to topics relevant to your needs.
+
+## Latest Updates
+
+This documentation is regularly updated to reflect the latest features and best practices. Check back frequently for new content.
+
+## Contributing
+
+Found an issue or want to improve the documentation? Contributions are welcome through the [GitHub repository](https://github.com/nagstler/mcp_on_ruby).
