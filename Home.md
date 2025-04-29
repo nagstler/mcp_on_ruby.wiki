@@ -1,6 +1,6 @@
 # MCP on Ruby Wiki
 
-Welcome to the official documentation for `mcp_on_ruby` - a Ruby implementation of the Managed Conversation Protocol.
+Welcome to the official documentation for `mcp_on_ruby` - a Ruby implementation of the Model Context Protocol.
 
 This wiki serves as the comprehensive guide to help you integrate, configure, and optimize MCP in your Ruby applications.
 
