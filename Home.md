@@ -14,6 +14,7 @@ This wiki serves as the comprehensive guide to help you integrate, configure, an
 ### Core Features
 - [Storage](Storage)
   - [Memory Storage](Memory-Storage)
+  - [ActiveRecord Storage](ActiveRecord-Storage)
   - [Redis Storage](Redis-Storage)
 - [API Reference](API-Reference)
 
