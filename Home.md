@@ -18,11 +18,6 @@ This wiki serves as the comprehensive guide to help you integrate, configure, an
   - [Redis Storage](Redis-Storage)
 - [API Reference](API-Reference)
 
-### Framework Integrations
-- [Rails Integration](Rails-Integration)
-  - [Redis Storage](Redis-Storage)
-  - [ActiveRecord Storage](ActiveRecord-Storage)
-
 ## Documentation Structure
 
 This documentation is organized to support both new users getting started with MCP on Ruby and experienced developers seeking specific implementation details.
